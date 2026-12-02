@@ -4711,7 +4711,7 @@ cc_prebuilt_library_shared {
             ],
             shared_libs: [
                 "libQSEEComAPI",
-                "libion",
+                "libion_qsecom_shim",
                 "libcutils",
                 "liblog",
                 "libhardware",
@@ -6219,7 +6219,7 @@ cc_prebuilt_binary {
                 "libhwbinder",
                 "libcutils",
                 "libQSEEComAPI",
-                "libion",
+                "libion_qsecom_shim",
                 "com.motorola.hardware.biometric.fingerprint@1.0",
                 "libc++",
                 "libc",
