@@ -86,7 +86,11 @@ PRODUCT_COPY_FILES += \
     vendor/motorola/corfur/proprietary/vendor/lib64/camera/fdconfigvideolite.bin:$(TARGET_COPY_OUT_VENDOR)/lib64/camera/fdconfigvideolite.bin
 
 PRODUCT_PACKAGES += \
+    libacdb-fts \
     libacdbloader \
+    libacdbrtac \
+    libadiertac \
+    libaudcal \
     com.mot.eeprom.mot_corfup_gc02m1_otp \
     com.mot.eeprom.mot_corfup_ov16a1q_eeprom \
     com.mot.eeprom.mot_corfup_s5k4h7_otp \
