@@ -3824,7 +3824,7 @@ cc_prebuilt_library_shared {
                 "libqmi_common_so",
                 "libqmi_encdec",
                 "libsensorslog",
-                "libsnsapi",
+                "libsnsapi-stock",
                 "libmot_afd",
                 "libz",
                 "libdl",
